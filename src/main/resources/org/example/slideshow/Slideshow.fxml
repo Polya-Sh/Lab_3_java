@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.geometry.Insets?>
+
+<VBox spacing="10" alignment="CENTER" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.slideshow.SlideshowController">
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <!-- Фильтры и эффекты -->
+    <HBox spacing="10" alignment="CENTER">
+        <Label text="Фильтр:"/>
+        <ComboBox fx:id="filterComboBox" prefWidth="150"/>
+        <Label text="Эффект:"/>
+        <ComboBox fx:id="effectComboBox" prefWidth="150"/>
+    </HBox>
+
+    <!-- Контейнер для изображения -->
+    <StackPane fx:id="imageContainer" style="-fx-border-color: #cccccc; -fx-border-width: 1px;">
+        <ImageView fx:id="imageView" fitWidth="600" fitHeight="400" preserveRatio="true"/>
+    </StackPane>
+
+    <!-- Информация о файле -->
+    <Label fx:id="fileInfoLabel" style="-fx-font-size: 12px; -fx-text-fill: #666666;"/>
+
+    <!-- Счетчик -->
+    <Label fx:id="counterLabel" style="-fx-font-size: 14px; -fx-font-weight: bold;"/>
+
+    <!-- Навигация -->
+    <HBox spacing="10" alignment="CENTER">
+        <Button fx:id="firstButton" text="&lt;&lt;" prefWidth="60"/>
+        <Button fx:id="prevButton" text="&lt;" prefWidth="60"/>
+        <Button fx:id="nextButton" text="&gt;" prefWidth="60"/>
+        <Button fx:id="lastButton" text="&gt;&gt;" prefWidth="60"/>
+        <Button fx:id="autoPlayButton" text="Авто" prefWidth="60"/>
+    </HBox>
+
+</VBox>
